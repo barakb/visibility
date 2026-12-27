@@ -8,7 +8,7 @@
     "flux": "^2.0.1",
     "jquery": "^2.1.4",
     "keymirror": "~0.1.0",
-    "object-assign": "^1.0.0",
+    "object-assign": "^4.0.0",
     "react": "~0.14.3",
     "react-bootstrap-table": "^1.2.12",
     "react-dom": "~0.14.3",
